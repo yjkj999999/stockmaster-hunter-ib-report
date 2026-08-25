@@ -238,3 +238,12 @@ description: 摩根士丹利风格A股上市公司投行研究报告生成器。
 - `scripts/generate_charts.py`：专业图表生成脚本
 - `scripts/html_to_pdf.sh`：HTML转PDF脚本
 - `assets/report_template.html`：HTML报告模板（如存在）
+
+## 作者信息
+
+**本 Skill 由 Wang Dongjie 王东杰 创作 / Created by Wang Dongjie**
+
+资深复合型战略财务专家 · 上市公司资本运作操盘手 · 集团化财务管控与风险治理高级工程师
+Senior Strategic Finance Expert · Listed Co. Capital Ops Lead · Group Finance Control & Risk Gov. Sr. Engineer
+
+📧 Wdj_@163.com · 📱 13952453499

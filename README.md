@@ -196,6 +196,17 @@ MIT License - 详见 [LICENSE](LICENSE) 文件 / See [LICENSE](LICENSE) file for
 
 ---
 
+## 👤 作者 / Author
+
+**本 Skill 由 Wang Dongjie 王东杰 创作 / Created by Wang Dongjie**
+
+资深复合型战略财务专家 · 上市公司资本运作操盘手 · 集团化财务管控与风险治理高级工程师
+Senior Strategic Finance Expert · Listed Co. Capital Ops Lead · Group Finance Control & Risk Gov. Sr. Engineer
+
+📧 Wdj_@163.com · 📱 13952453499
+
+---
+
 ## 📞 联系方式 / Contact
 
 如有问题或建议，请通过GitHub Issues联系 / For questions or suggestions, please contact via GitHub Issues.
