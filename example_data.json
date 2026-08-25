@@ -1,0 +1,71 @@
+{
+  "stock_name": "中粮资本 / COFCO Capital",
+  "stock_code": "002423.SZ",
+  "current_price": 9.62,
+  "kline": [
+    {"date": "07-28", "close": 8.85, "volume": 1200},
+    {"date": "07-29", "close": 8.92, "volume": 1350},
+    {"date": "07-30", "close": 8.78, "volume": 1100},
+    {"date": "07-31", "close": 8.85, "volume": 1250},
+    {"date": "08-01", "close": 8.95, "volume": 1400},
+    {"date": "08-04", "close": 8.88, "volume": 1150},
+    {"date": "08-05", "close": 8.92, "volume": 1300},
+    {"date": "08-06", "close": 8.85, "volume": 1050},
+    {"date": "08-07", "close": 8.90, "volume": 1200},
+    {"date": "08-08", "close": 8.95, "volume": 1350},
+    {"date": "08-11", "close": 8.88, "volume": 1100},
+    {"date": "08-12", "close": 8.92, "volume": 1250},
+    {"date": "08-13", "close": 8.85, "volume": 1000},
+    {"date": "08-14", "close": 8.90, "volume": 1150},
+    {"date": "08-15", "close": 8.95, "volume": 1300},
+    {"date": "08-18", "close": 8.88, "volume": 1050},
+    {"date": "08-19", "close": 8.92, "volume": 1200},
+    {"date": "08-20", "close": 8.97, "volume": 1400},
+    {"date": "08-21", "close": 8.97, "volume": 1544},
+    {"date": "08-22", "close": 8.95, "volume": 1300},
+    {"date": "08-25", "close": 9.30, "volume": 4599},
+    {"date": "08-26", "close": 9.62, "volume": 6140}
+  ],
+  "financials": [
+    {"period": "2023", "revenue": 88.5, "net_profit": 10.2},
+    {"period": "2024", "revenue": 92.5, "net_profit": 25.5},
+    {"period": "2025", "revenue": 95.9, "net_profit": 11.3},
+    {"period": "2026H1", "revenue": 51.9, "net_profit": 9.2}
+  ],
+  "peers": [
+    {"name": "中粮资本", "pe": 18.4, "pb": 0.96, "is_target": true},
+    {"name": "五矿资本", "pe": 15.2, "pb": 0.78},
+    {"name": "中航资本", "pe": 22.5, "pb": 1.15},
+    {"name": "国投资本", "pe": 19.8, "pb": 0.92},
+    {"name": "越秀金控", "pe": 16.5, "pb": 0.85}
+  ],
+  "fibonacci": {
+    "base_price": 9.30,
+    "stop_loss": 9.02,
+    "t1": 12.85,
+    "t2": 13.95,
+    "t3": 15.05,
+    "t4": 18.60,
+    "t5": 22.15,
+    "t6": 24.35
+  },
+  "position": {
+    "shares": 8000000,
+    "cost_price": 9.61
+  },
+  "segments": [
+    {"name": "保险 / Insurance", "revenue": 45.5, "profit": 8.5},
+    {"name": "信托 / Trust", "revenue": 28.3, "profit": 6.5},
+    {"name": "期货 / Futures", "revenue": 15.2, "profit": 2.4},
+    {"name": "其他 / Others", "revenue": 6.9, "profit": -6.1}
+  ],
+  "risks": [
+    {"category": "市场风险 / Market", "score": 5, "industry_avg": 6},
+    {"category": "行业风险 / Industry", "score": 4, "industry_avg": 5},
+    {"category": "公司风险 / Company", "score": 3, "industry_avg": 5},
+    {"category": "财务风险 / Financial", "score": 6, "industry_avg": 5},
+    {"category": "技术风险 / Technical", "score": 4, "industry_avg": 6},
+    {"category": "估值风险 / Valuation", "score": 3, "industry_avg": 5},
+    {"category": "黑天鹅 / Black Swan", "score": 2, "industry_avg": 3}
+  ]
+}
